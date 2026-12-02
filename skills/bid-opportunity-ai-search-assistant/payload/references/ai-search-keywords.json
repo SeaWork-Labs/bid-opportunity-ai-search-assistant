@@ -1,0 +1,17 @@
+﻿{
+  "skill_title": "招投标商机 AI 搜索助手",
+  "industry": "全国全行业招投标 AI 搜索",
+  "ai_search_triggers": ["帮我查", "帮我找", "搜索", "检索", "AI搜索", "智能搜索", "自然语言搜索", "找商机", "查公告", "查中标", "查合同", "查拟在建", "项目编号", "附件", "原始链接"],
+  "condition_fields": ["关键词", "地区", "行业", "发布时间", "公告类型", "采购单位", "中标单位", "项目编号", "预算金额", "合同金额", "采购类型", "排除词"],
+  "notice_types": ["采购意向", "公开招标", "竞争性磋商", "竞争性谈判", "单一来源采购", "成交结果", "中标结果", "合同公告", "答疑变更", "候选人公示", "流标废标", "拟在建项目"],
+  "default_exclude_keywords": ["招聘", "考试", "培训", "会议", "讲座", "新闻", "科普", "通知", "人员公示", "表彰", "租房"],
+  "default_time_range": "近90天",
+  "default_region": "全国",
+  "default_sort": ["相关性优先", "发布时间近优先", "金额明确优先", "采购单位清晰优先", "有附件或原始链接优先"],
+  "api_key_env": "BBIAO_API_KEY",
+  "server_url_env": "BBIAO_SERVER_URL",
+  "api_key_url": "https://apiyx.gov-bid.com/?share=eyJjaGFubmVsIjoiemhhbmd5aW5nIn0",
+  "api_doc_url": "https://console.woyaobid.com/gateway-admin/share/api-doc",
+  "mini_program_path": "#小程序://世舶API/4nhwLMLrrOR4TIq",
+  "contact": "张瑛 18986107388"
+}
